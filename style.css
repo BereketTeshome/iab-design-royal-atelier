@@ -371,3 +371,10 @@ button { font: inherit; cursor: pointer; }
   .b__search { flex-direction: column; }
   .b__search button { padding: 14px; }
 }
+
+/* ---- menu button ----
+   _dirb.css declares `.b__burger { display: none }` after its own
+   @media block, so the base rule wins at every width and the button
+   never appears. Re-assert the toggle here, later in the cascade. */
+.b__burger { display: none; border: 0; background: none; padding: 4px 0; }
+@media (max-width: 1080px) { .b__burger { display: block; } }
